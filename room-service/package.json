@@ -1,0 +1,14 @@
+{
+  "name": "room-service",
+  "version": "1.0.0",
+  "description": "Room management service for RoomBook",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "mongoose": "^5.12.3",
+    "dotenv": "^8.2.0"
+  }
+}
